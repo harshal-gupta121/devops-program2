@@ -4,7 +4,7 @@ RUN AFTER CLONING
 1. Clone the repository and enter the folder:
        git clone https://github.com/harshal-gupta121/devops-program2.git
        cd devops-program2
-       sudo apt-get update && apt install npm
+       sudo apt-get update && sudo apt install npm
 
 
 2. Build the multi-stage Docker image:
