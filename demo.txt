@@ -1,0 +1,36 @@
+--------------------------------------------------------------
+RUN AFTER CLONING
+--------------------------------------------------------------
+1. Clone the repository and enter the folder:
+       git clone https://github.com/harshal-gupta121/devops-program2.git
+       cd devops-program2
+       sudo apt-get update && apt install npm
+
+
+2. Build the multi-stage Docker image:
+       docker build -t program-2 .
+
+3. Verify the image:
+       docker images
+
+4. Run the container:
+       docker run -it -p 3000:3000 program-2
+
+5. Expected terminal output:
+       Server running on port 3000
+
+(Note: Prefix docker commands with "sudo" if permission is denied.)
+
+--------------------------------------------------------------
+TESTING IN THE BROWSER
+--------------------------------------------------------------
+1. Open http://localhost:3000
+   Result: Displays "Hello from multi-stage Docker!"
+
+2. Press Ctrl + C in the terminal to stop the container.
+
+3. Remove container and delete image (cleanup):
+       docker container ls -a
+       docker container stop <container-id>
+       docker container rm <container-id>
+       docker image rm program-2
